@@ -1,6 +1,6 @@
 name: push
 description: Push notifications in Flutter without firebase_messaging for Android, iOS and macOS.
-version: 3.3.3
+version: 3.4.0
 repository: https://github.com/ben-xD/push
 issue_tracker: https://github.com/ben-xD/push/issues
 homepage: https://tlduck.com/
@@ -8,6 +8,7 @@ homepage: https://tlduck.com/
 environment:
   # Built-in Kotlin support for plugins landed in Flutter 3.44.0. See
   # https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+  # (this also covers SwiftPM via FlutterFramework, 3.41, and the UIScene APIs, 3.38).
   sdk: ">=3.12.0 <4.0.0"
   flutter: ">=3.44.0"
 
